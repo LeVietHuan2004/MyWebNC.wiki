@@ -34,31 +34,32 @@ Tải và cài đặt tại: [https://getcomposer.org/](https://getcomposer.org/
 **Bước 2: Tạo project Laravel mới**  
 ```bash
 composer create-project laravel/laravel example-app
+```
 Bước 3: Chạy server phát triển
 
 bash
 Copy code
-cd example-app
-php artisan serve
+`cd example-app`
+`php artisan serve`
 Sau khi chạy, truy cập đường dẫn:
-👉 http://127.0.0.1:8000
+👉` http://127.0.0.1:8000`
 
 🧾 Cấu hình file .env
 Sau khi cài đặt, mở file .env để thiết lập môi trường:
 
 env
 Copy code
-APP_NAME="MyApp"
-APP_ENV=local
-APP_KEY=base64:...
-APP_URL=http://localhost
+``APP_NAME="MyApp"``
+``APP_ENV=local``
+``APP_KEY=base64:...``
+``APP_URL=http://localhost``
 
-DB_CONNECTION=mysql
-DB_HOST=127.0.0.1
-DB_PORT=3306
-DB_DATABASE=myapp
-DB_USERNAME=root
-DB_PASSWORD=
+``DB_CONNECTION=mysql``
+``DB_HOST=127.0.0.1``
+``DB_PORT=3306``
+``DB_DATABASE=myapp``
+``DB_USERNAME=root``
+``DB_PASSWORD=``
 Tại đây bạn có thể chỉnh các thông tin như tên ứng dụng, kết nối cơ sở dữ liệu, URL, v.v.
 
 🛠️ Các công cụ hỗ trợ Laravel
@@ -84,6 +85,8 @@ example-app/
 ├── storage/           # Cache, logs, file upload tạm
 ├── tests/             # Chứa các bài test (Unit/Feature)
 └── vendor/            # Thư viện cài qua Composer
+
+---
 # User story 4:
 ## 1.Tạo project Laravel mới:
 Dùng câu lệnh:
