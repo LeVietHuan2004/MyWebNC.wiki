@@ -84,9 +84,8 @@ example-app/
 ├── storage/           # Cache, logs, file upload tạm
 ├── tests/             # Chứa các bài test (Unit/Feature)
 └── vendor/            # Thư viện cài qua Composer
-User story 4:
-###1.Tạo project Laravel mới:
+# User story 4:
+## 1.Tạo project Laravel mới:
 Dùng câu lệnh:
-`composer create-project laravel/laravel example-app`
-
+`composer create-project laravel/laravel huanrose`
 
