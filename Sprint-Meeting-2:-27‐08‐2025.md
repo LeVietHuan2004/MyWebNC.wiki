@@ -32,13 +32,11 @@ Framework này tuân thủ mô hình **MVC (Model - View - Controller)**, giúp 
 Tải và cài đặt tại: [https://getcomposer.org/](https://getcomposer.org/)
 
 **Bước 2: Tạo project Laravel mới**  
-```bash
+```
 composer create-project laravel/laravel example-app
 ```
 Bước 3: Chạy server phát triển
 
-bash
-Copy code
 `cd example-app`
 `php artisan serve`
 Sau khi chạy, truy cập đường dẫn:
@@ -47,8 +45,6 @@ Sau khi chạy, truy cập đường dẫn:
 🧾 Cấu hình file .env
 Sau khi cài đặt, mở file .env để thiết lập môi trường:
 
-env
-Copy code
 ``APP_NAME="MyApp"``
 ``APP_ENV=local``
 ``APP_KEY=base64:...``
@@ -72,9 +68,9 @@ Tinker: Công cụ CLI tương tác, cho phép chạy lệnh và kiểm thử nh
 📂 Cấu trúc thư mục trong Laravel
 Sau khi cài đặt thành công, thư mục Laravel có cấu trúc như sau:
 
-csharp
-Copy code
+
 example-app/
+
 ├── app/               # Code chính của ứng dụng (Models, Controllers, Policies...)
 
 ├── bootstrap/         # File bootstrap khởi tạo ứng dụng
