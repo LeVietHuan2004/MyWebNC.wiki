@@ -51,6 +51,9 @@ delete → xóa
 `Route::prefix('admin')->middleware('auth')->group(function () {`
     `Route::get('/dashboard', [AdminController::class, 'dashboard'])->name('admin.dashboard');`
 `});`
+## Demo
+<img width="1165" height="522" alt="image" src="https://github.com/user-attachments/assets/91dc70eb-1874-4ef3-9524-71afeb8c6a0d" />
+
 
 # User story 6: Controller
 ## Controller là gì?
@@ -74,6 +77,10 @@ Route::get('/products/{id}', [ProductController::class,'show']);
 3. Dependency Injection: Laravel tự cung cấp Request, service custom vào tham số hàm.
 4. Middleware cấp controller: đặt trong __construct() để áp dụng chung.
 5. Giữ mỗi action làm một việc rõ ràng (dễ test / đọc).
+
+## Demo
+<img width="1032" height="484" alt="image" src="https://github.com/user-attachments/assets/eeba1904-7bca-49a4-82dd-be8c536a309d" />
+
 
 # User story 7: View
 ## View là gì?
@@ -100,6 +107,10 @@ Controller cung cấp dữ liệu:
 3. Tái sử dụng: @include, components cho các khối lặp.
 4. Phân trang: {{ $list->links() }} tạo sẵn HTML.
 5. Giảm logic: Chuẩn bị dữ liệu đầy đủ ở controller (ví dụ format số, gắn cờ trạng thái).
+
+## Demo
+<img width="1352" height="699" alt="image" src="https://github.com/user-attachments/assets/344469e2-8c0b-46a0-aae0-028180029df7" />
+
 
 
 
