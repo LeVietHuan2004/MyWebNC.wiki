@@ -76,14 +76,23 @@ csharp
 Copy code
 example-app/
 ├── app/               # Code chính của ứng dụng (Models, Controllers, Policies...)
+
 ├── bootstrap/         # File bootstrap khởi tạo ứng dụng
+
 ├── config/            # File cấu hình hệ thống
+
 ├── database/          # Migrations, Seeders, Factories
+
 ├── public/            # Public assets (CSS, JS, hình ảnh) và index.php
+
 ├── resources/         # Blade views, file ngôn ngữ, và frontend assets
+
 ├── routes/            # Định nghĩa route (web.php, api.php, console.php)
+
 ├── storage/           # Cache, logs, file upload tạm
+
 ├── tests/             # Chứa các bài test (Unit/Feature)
+
 └── vendor/            # Thư viện cài qua Composer
 
 ---
