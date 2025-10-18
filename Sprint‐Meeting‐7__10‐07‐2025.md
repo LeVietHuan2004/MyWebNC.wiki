@@ -10,7 +10,7 @@ Laravel hỗ trợ mạnh mẽ cho việc xây dựng RESTful API nhờ vào cá
 
 | **Thành phần** | **Mô tả** |
 |----------------|-----------|
-| **Route (api.php)** | Định nghĩa các endpoint cho API (ví dụ: `/api/users`, `/api/tours`). |
+| **Route (api.php)** | Định nghĩa các endpoint cho API (ví dụ: `/api/users`, `/api/products`). |
 | **Controller (API Controller)** | Xử lý logic nghiệp vụ cho từng endpoint, thường kế thừa `App\Http\Controllers\Controller`. |
 | **Model & Eloquent ORM** | Làm việc với cơ sở dữ liệu dễ dàng và trực quan. |
 | **Request & Response** | Laravel cung cấp `Request` để nhận dữ liệu và `Response` để trả về kết quả dưới dạng JSON. |
