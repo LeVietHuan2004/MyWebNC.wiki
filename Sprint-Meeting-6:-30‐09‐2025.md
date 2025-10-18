@@ -28,9 +28,11 @@ Dự án sử dụng Aiven làm dịch vụ database đám mây cho MySQL, thay 
   * Trong dự án, tạo hoặc chỉnh sửa .env (cho local) hoặc .env.production (cho Railway).
   * Thêm cấu hình:
 ```DB_CONNECTION=mysql
-DB_HOST=web-booking-travel-db-1234.aivencloud.com
-DB_PORT=3306
-DB_DATABASE=defaultdb
-DB_USERNAME=avnadmin
-DB_PASSWORD=your-secure-password-here
+ DB_HOST=huan-db-huanlee2004-c71e.b.aivencloud.com
+ DB_PORT=11101
+ DB_DATABASE=defaultdb
+ DB_USERNAME=avnadmin
+ DB_PASSWORD=AVNS_1CDTjjkEffhSmXSaIwr
+ DB_URI=mysql://avnadmin:AVNS_1CDTjjkEffhSmXSaIwr@huan-db-huanlee2004-c71e.b.aivencloud.com:11101/defaultdb?ssl-mode=REQUIRED
+ DB_SSLMODE=REQUIRED
 ```
