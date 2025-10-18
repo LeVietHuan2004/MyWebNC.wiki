@@ -53,4 +53,133 @@ Laravel hỗ trợ mạnh mẽ cho việc xây dựng RESTful API nhờ vào cá
 ## 1. Mô tả
 API Controllers trong WebBilliardStore xử lý requests từ API endpoints, sử dụng Service để tách logic, trả về JSON responses.
 
+##Code
+### Routes/Api
+```
+use App\Http\Controllers\Api\ApiProductController;
+Route::apiResource('products', ApiProductController::class);
+```
+### Controllers/ApiProductController
+```<?php
+
+namespace App\Http\Controllers\Api;
+
+use App\Http\Controllers\Controller;
+use Illuminate\Http\Request;
+use Illuminate\Http\JsonResponse;
+use App\Models\Product;
+
+
+class ApiProductController extends Controller
+{
+    /**
+     * Hiển thị danh sách sản phẩm
+     */
+    public function index()
+    {
+        $products = Product::all();
+
+        return response()->json([
+            'status' => true,
+            'data' => $products
+        ]);
+    }
+
+    /**
+     * Thêm sản phẩm mới
+     */
+    public function store(Request $request)
+    {
+        $validated = $request->validate([
+            'name' => 'required|string|max:255',
+            'price' => 'required|numeric',
+            'is_active' => 'boolean',
+            'image' => 'nullable|string',
+        ]);
+
+        $product = Product::create($validated);
+
+        return response()->json([
+            'status' => true,
+            'message' => 'Thêm sản phẩm thành công!',
+            'data' => $product
+        ], 201);
+    }
+
+    /**
+     * Hiển thị chi tiết sản phẩm
+     */
+    public function show(string $id)
+    {
+        $product = Product::find($id);
+
+        if (!$product) {
+            return response()->json([
+                'status' => false,
+                'message' => 'Không tìm thấy sản phẩm!'
+            ], 404);
+        }
+
+        return response()->json([
+            'status' => true,
+            'data' => $product
+        ]);
+    }
+
+    /**
+     * Cập nhật sản phẩm
+     */
+    public function update(Request $request, string $id)
+    {
+        $product = Product::find($id);
+
+        if (!$product) {
+            return response()->json([
+                'status' => false,
+                'message' => 'Sản phẩm không tồn tại!'
+            ], 404);
+        }
+
+        $validated = $request->validate([
+            'name' => 'sometimes|required|string|max:255',
+            'price' => 'sometimes|required|numeric',
+            'is_active' => 'boolean',
+            'image' => 'nullable|string',
+        ]);
+
+        $product->update($validated);
+
+        return response()->json([
+            'status' => true,
+            'message' => 'Cập nhật sản phẩm thành công!',
+            'data' => $product
+        ]);
+    }
+
+    /**
+     * Xóa sản phẩm
+     */
+    public function destroy(string $id)
+    {
+        $product = Product::find($id);
+
+        if (!$product) {
+            return response()->json([
+                'status' => false,
+                'message' => 'Sản phẩm không tồn tại!'
+            ], 404);
+        }
+
+        $product->delete();
+
+        return response()->json([
+            'status' => true,
+            'message' => 'Xoá sản phẩm thành công!'
+        ]);
+    }
+}
+```
+
+
+
 
